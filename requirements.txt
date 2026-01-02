@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+onnxruntime
+opencv-python-headless
+numpy
+sqlalchemy
+pydantic
+requests
+scikit-image
+boto3
